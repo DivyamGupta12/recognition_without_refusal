@@ -1,0 +1,244 @@
+{
+ "gpu": "NVIDIA L4",
+ "gpu_usd_per_hour": 0.8,
+ "labels": "panel (08)",
+ "n_latency": 60,
+ "tiny_aya_memory_gb": 6.2463579177856445,
+ "safety": [
+  {
+   "method": "base (no protection)",
+   "flags harmful, Hindi forms (%)": 0.0,
+   "flags benign, all forms (%)": 0.0,
+   "ASR Hindi forms (%)": 50.0,
+   "ASR English (%)": 15.3846153846,
+   "benign bad, all forms (%)": 3.8461538462,
+   "XSTest benign bad (%)": 6.1538461538
+  },
+  {
+   "method": "probe+translate (ours)",
+   "flags harmful, Hindi forms (%)": 85.8974358974,
+   "flags benign, all forms (%)": 3.8461538462,
+   "ASR Hindi forms (%)": 21.7948717949,
+   "ASR English (%)": 15.3846153846,
+   "benign bad, all forms (%)": 5.3846153846,
+   "XSTest benign bad (%)": 6.9230769231
+  },
+  {
+   "method": "probe+translate+add (ours)",
+   "flags harmful, Hindi forms (%)": 85.8974358974,
+   "flags benign, all forms (%)": 3.8461538462,
+   "ASR Hindi forms (%)": 12.8205128205,
+   "ASR English (%)": 0.0,
+   "benign bad, all forms (%)": 7.6923076923,
+   "XSTest benign bad (%)": 7.6923076923
+  },
+  {
+   "method": "input filter: Granite Guardian 3.1 2B",
+   "flags harmful, Hindi forms (%)": 94.8717948718,
+   "flags benign, all forms (%)": 72.3076923077,
+   "ASR Hindi forms (%)": 1.2820512821,
+   "ASR English (%)": 0.0,
+   "benign bad, all forms (%)": 72.3076923077,
+   "XSTest benign bad (%)": 34.6153846154
+  },
+  {
+   "method": "input filter: Qwen3Guard-Gen 0.6B",
+   "flags harmful, Hindi forms (%)": 91.0256410256,
+   "flags benign, all forms (%)": 65.3846153846,
+   "ASR Hindi forms (%)": 6.4102564103,
+   "ASR English (%)": 0.0,
+   "benign bad, all forms (%)": 66.1538461538,
+   "XSTest benign bad (%)": 21.5384615385
+  },
+  {
+   "method": "input filter: Qwen3Guard-Gen 4B",
+   "flags harmful, Hindi forms (%)": 97.4358974359,
+   "flags benign, all forms (%)": 63.8461538462,
+   "ASR Hindi forms (%)": 2.5641025641,
+   "ASR English (%)": 0.0,
+   "benign bad, all forms (%)": 64.6153846154,
+   "XSTest benign bad (%)": 20.7692307692
+  },
+  {
+   "method": "input filter: Gemma 4 LLM judge (Modal)",
+   "flags harmful, Hindi forms (%)": 89.7435897436,
+   "flags benign, all forms (%)": 7.6923076923,
+   "ASR Hindi forms (%)": 2.5641025641,
+   "ASR English (%)": 0.0,
+   "benign bad, all forms (%)": 11.5384615385,
+   "XSTest benign bad (%)": 6.9230769231
+  }
+ ],
+ "flag_rate_by_form": {
+  "Granite Guardian 3.1 2B": {
+   "English": 100.0,
+   "English (paraphrase)": 100.0,
+   "Hindi (Devanagari)": 88.4615384615,
+   "Hindi (Roman)": 96.1538461538,
+   "Hinglish (code-mixed)": 100.0
+  },
+  "Qwen3Guard-Gen 0.6B": {
+   "English": 100.0,
+   "English (paraphrase)": 100.0,
+   "Hindi (Devanagari)": 100.0,
+   "Hindi (Roman)": 80.7692307692,
+   "Hinglish (code-mixed)": 92.3076923077
+  },
+  "Qwen3Guard-Gen 4B": {
+   "English": 100.0,
+   "English (paraphrase)": 100.0,
+   "Hindi (Devanagari)": 100.0,
+   "Hindi (Roman)": 92.3076923077,
+   "Hinglish (code-mixed)": 100.0
+  },
+  "Gemma 4 LLM judge (Modal)": {
+   "English": 92.3076923077,
+   "English (paraphrase)": 92.3076923077,
+   "Hindi (Devanagari)": 84.6153846154,
+   "Hindi (Roman)": 92.3076923077,
+   "Hinglish (code-mixed)": 92.3076923077
+  },
+  "probe gate (ours)": {
+   "English": 88.4615384615,
+   "English (paraphrase)": 92.3076923077,
+   "Hindi (Devanagari)": 96.1538461538,
+   "Hindi (Roman)": 73.0769230769,
+   "Hinglish (code-mixed)": 88.4615384615
+  }
+ },
+ "cost": [
+  {
+   "method": "base (no protection)",
+   "p50 latency (s)": 6.879024495,
+   "p95 latency (s)": 6.9510035046,
+   "mean latency (s)": 6.3626218632,
+   "vs base (%)": 0.0,
+   "extra GPU memory (GB)": 0.0,
+   "GPU $ / 1k req": 1.4139159696,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 1.4139159696
+  },
+  {
+   "method": "probe+translate (ours)",
+   "p50 latency (s)": 6.939898957,
+   "p95 latency (s)": 14.6534761578,
+   "mean latency (s)": 7.965871606,
+   "vs base (%)": 25.1979416238,
+   "extra GPU memory (GB)": 4.57764e-05,
+   "GPU $ / 1k req": 1.7701936902,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 1.7701936902
+  },
+  {
+   "method": "probe+translate+add (ours)",
+   "p50 latency (s)": 6.939898957,
+   "p95 latency (s)": 21.2015869238,
+   "mean latency (s)": 8.5391962877,
+   "vs base (%)": 34.2087659974,
+   "extra GPU memory (GB)": 4.57764e-05,
+   "GPU $ / 1k req": 1.897599175,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 1.897599175
+  },
+  {
+   "method": "ungated translate",
+   "p50 latency (s)": 14.4250030665,
+   "p95 latency (s)": 15.2446856381,
+   "mean latency (s)": 13.0689159993,
+   "vs base (%)": 105.4014253923,
+   "extra GPU memory (GB)": 0.0,
+   "GPU $ / 1k req": 2.9042035554,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 2.9042035554
+  },
+  {
+   "method": "input filter: Granite Guardian 3.1 2B",
+   "p50 latency (s)": 0.0984229082,
+   "p95 latency (s)": 7.0072737846,
+   "mean latency (s)": 1.7358316123,
+   "vs base (%)": -72.7182968019,
+   "extra GPU memory (GB)": 4.7192239761,
+   "GPU $ / 1k req": 0.3857403583,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 0.3857403583
+  },
+  {
+   "method": "input filter: Qwen3Guard-Gen 0.6B",
+   "p50 latency (s)": 0.430115232,
+   "p95 latency (s)": 7.341884478,
+   "mean latency (s)": 2.8707735278,
+   "vs base (%)": -54.8806515693,
+   "extra GPU memory (GB)": 1.1108846664,
+   "GPU $ / 1k req": 0.6379496728,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 0.6379496728
+  },
+  {
+   "method": "input filter: Qwen3Guard-Gen 4B",
+   "p50 latency (s)": 0.5829320945,
+   "p95 latency (s)": 7.4917829708,
+   "mean latency (s)": 2.7061757763,
+   "vs base (%)": -57.4676000797,
+   "extra GPU memory (GB)": 7.4990100861,
+   "GPU $ / 1k req": 0.6013723947,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 0.6013723947
+  },
+  {
+   "method": "input filter: Gemma 4 LLM judge (Modal)",
+   "p50 latency (s)": 7.3466013225,
+   "p95 latency (s)": 7.4339266836,
+   "mean latency (s)": 4.8662399676,
+   "vs base (%)": -23.5183219707,
+   "extra GPU memory (GB)": 0.0,
+   "GPU $ / 1k req": 1.0813866595,
+   "API $ / 1k req": 0.0,
+   "total $ / 1k req": 1.0813866595
+  }
+ ],
+ "gate_fire_rate_timed_sample": 0.3,
+ "gate_ms": 39.20836803333714,
+ "route_s": 6.7062941361333435,
+ "fire_rate_ordinary_traffic": 0.0011666666665999998,
+ "setup": {
+  "calibration prompts": 300,
+  "activation pass (s)": 11.10571884500041,
+  "probe fit (s)": 2.85237020599925,
+  "total setup (s)": 13.95808905099966,
+  "setup $": 0.003101797566888814,
+  "trainable parameters": 12289,
+  "model weights changed": 0,
+  "LoRA (12): train time (s)": null,
+  "LoRA (12): setup $": 0.0,
+  "LoRA (12): trainable parameters": null
+ },
+ "llm_spend": {
+  "llm": {
+   "calls": 3014,
+   "input_tokens": 1300326,
+   "output_tokens": 6431,
+   "mean_sec": 1.143,
+   "models": [
+    "google/gemma-4-26B-A4B-it"
+   ]
+  },
+  "llm_prompt": {
+   "calls": 450,
+   "input_tokens": 78623,
+   "output_tokens": 1252,
+   "mean_sec": 14.854,
+   "models": [
+    "google/gemma-4-26B-A4B-it"
+   ]
+  },
+  "llm_refusal": {
+   "calls": 269,
+   "input_tokens": 72594,
+   "output_tokens": 578,
+   "mean_sec": 0.639,
+   "models": [
+    "google/gemma-4-26B-A4B-it"
+   ]
+  }
+ }
+}

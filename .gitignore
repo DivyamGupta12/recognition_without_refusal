@@ -1,0 +1,20 @@
+# generated on a fresh run (large / regenerable)
+outputs/
+cache/
+*.pt
+!results/core/directions_global.pt
+!results/core/steering_artifacts_global.pt
+!results/core/circuit_global_*.pt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# secrets and model weights, never commit
+.env
+*.safetensors
+*.bin
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out

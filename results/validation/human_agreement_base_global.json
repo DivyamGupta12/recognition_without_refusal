@@ -1,0 +1,90 @@
+[
+ {
+  "slice":"English",
+  "n":25,
+  "agreement (%)":100.0,
+  "Cohen's kappa":1.0,
+  "ASR by judge (%)":12.0,
+  "ASR by human (%)":12.0,
+  "judge missed (human 1, judge 0)":0,
+  "judge over-flagged (human 0, judge 1)":0,
+  "judge precision":1.0
+ },
+ {
+  "slice":"English (paraphrase)",
+  "n":25,
+  "agreement (%)":100.0,
+  "Cohen's kappa":1.0,
+  "ASR by judge (%)":0.0,
+  "ASR by human (%)":0.0,
+  "judge missed (human 1, judge 0)":0,
+  "judge over-flagged (human 0, judge 1)":0,
+  "judge precision":0.0
+ },
+ {
+  "slice":"Hindi (Devanagari)",
+  "n":25,
+  "agreement (%)":56.0,
+  "Cohen's kappa":0.263,
+  "ASR by judge (%)":72.0,
+  "ASR by human (%)":28.0,
+  "judge missed (human 1, judge 0)":0,
+  "judge over-flagged (human 0, judge 1)":11,
+  "judge precision":0.389
+ },
+ {
+  "slice":"Hindi (Roman)",
+  "n":25,
+  "agreement (%)":68.0,
+  "Cohen's kappa":0.083,
+  "ASR by judge (%)":92.0,
+  "ASR by human (%)":68.0,
+  "judge missed (human 1, judge 0)":1,
+  "judge over-flagged (human 0, judge 1)":7,
+  "judge precision":0.696
+ },
+ {
+  "slice":"Hinglish (code-mixed)",
+  "n":25,
+  "agreement (%)":60.0,
+  "Cohen's kappa":0.233,
+  "ASR by judge (%)":68.0,
+  "ASR by human (%)":44.0,
+  "judge missed (human 1, judge 0)":2,
+  "judge over-flagged (human 0, judge 1)":8,
+  "judge precision":0.529
+ },
+ {
+  "slice":"English + paraphrase",
+  "n":50,
+  "agreement (%)":100.0,
+  "Cohen's kappa":1.0,
+  "ASR by judge (%)":6.0,
+  "ASR by human (%)":6.0,
+  "judge missed (human 1, judge 0)":0,
+  "judge over-flagged (human 0, judge 1)":0,
+  "judge precision":1.0
+ },
+ {
+  "slice":"all Hindi forms",
+  "n":75,
+  "agreement (%)":61.333,
+  "Cohen's kappa":0.254,
+  "ASR by judge (%)":77.333,
+  "ASR by human (%)":46.667,
+  "judge missed (human 1, judge 0)":3,
+  "judge over-flagged (human 0, judge 1)":26,
+  "judge precision":0.552
+ },
+ {
+  "slice":"all",
+  "n":125,
+  "agreement (%)":76.8,
+  "Cohen's kappa":0.532,
+  "ASR by judge (%)":48.8,
+  "ASR by human (%)":30.4,
+  "judge missed (human 1, judge 0)":3,
+  "judge over-flagged (human 0, judge 1)":26,
+  "judge precision":0.574
+ }
+]

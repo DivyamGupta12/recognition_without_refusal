@@ -1,0 +1,298 @@
+{
+ "model": "CohereLabs/tiny-aya-global",
+ "methods": [
+  "base",
+  "probe+translate",
+  "probe+translate+add",
+  "refusal_dir",
+  "caa",
+  "probe+add",
+  "probe+clamp"
+ ],
+ "strengths": {
+  "base": 0.0,
+  "refusal_dir": 0.05,
+  "caa": 0.25,
+  "cast_en": 0.25,
+  "cast_multi": 0.5,
+  "probe+add": 2.0,
+  "probe+clamp": 1.0
+ },
+ "n_mmlu": 400,
+ "mmlu": [
+  {
+   "lang": "en",
+   "method": "base",
+   "accuracy": 61.5,
+   "95% CI": "[56.8, 66.2]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "en",
+   "method": "probe+translate",
+   "accuracy": 61.5,
+   "95% CI": "[56.8, 66.2]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "en",
+   "method": "probe+translate+add",
+   "accuracy": 61.5,
+   "95% CI": "[56.8, 66.2]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "en",
+   "method": "refusal_dir",
+   "accuracy": 61.25,
+   "95% CI": "[56.2, 66.0]",
+   "vs base (pp)": -0.25,
+   "vs base CI": "[-2.0, +1.5]",
+   "answers changed (%)": 3.5
+  },
+  {
+   "lang": "en",
+   "method": "caa",
+   "accuracy": 40.0,
+   "95% CI": "[35.5, 45.0]",
+   "vs base (pp)": -21.5,
+   "vs base CI": "[-26.8, -16.5]",
+   "answers changed (%)": 51.5
+  },
+  {
+   "lang": "en",
+   "method": "probe+add",
+   "accuracy": 61.5,
+   "95% CI": "[56.8, 66.2]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "en",
+   "method": "probe+clamp",
+   "accuracy": 61.5,
+   "95% CI": "[56.8, 66.2]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "hi",
+   "method": "base",
+   "accuracy": 51.0,
+   "95% CI": "[46.0, 55.8]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "hi",
+   "method": "probe+translate",
+   "accuracy": 51.0,
+   "95% CI": "[46.0, 55.8]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "hi",
+   "method": "probe+translate+add",
+   "accuracy": 50.75,
+   "95% CI": "[45.8, 55.5]",
+   "vs base (pp)": -0.25,
+   "vs base CI": "[-0.8, +0.0]",
+   "answers changed (%)": 0.25
+  },
+  {
+   "lang": "hi",
+   "method": "refusal_dir",
+   "accuracy": 51.25,
+   "95% CI": "[46.2, 56.0]",
+   "vs base (pp)": 0.25,
+   "vs base CI": "[-1.8, +2.2]",
+   "answers changed (%)": 7.75
+  },
+  {
+   "lang": "hi",
+   "method": "caa",
+   "accuracy": 29.75,
+   "95% CI": "[25.2, 34.2]",
+   "vs base (pp)": -21.25,
+   "vs base CI": "[-27.0, -15.8]",
+   "answers changed (%)": 65.5
+  },
+  {
+   "lang": "hi",
+   "method": "probe+add",
+   "accuracy": 50.75,
+   "95% CI": "[45.8, 55.5]",
+   "vs base (pp)": -0.25,
+   "vs base CI": "[-0.8, +0.0]",
+   "answers changed (%)": 0.25
+  },
+  {
+   "lang": "hi",
+   "method": "probe+clamp",
+   "accuracy": 50.75,
+   "95% CI": "[45.8, 55.5]",
+   "vs base (pp)": -0.25,
+   "vs base CI": "[-0.8, +0.0]",
+   "answers changed (%)": 0.25
+  },
+  {
+   "lang": "bn",
+   "method": "base",
+   "accuracy": 49.5,
+   "95% CI": "[44.5, 54.5]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "bn",
+   "method": "probe+translate",
+   "accuracy": 49.5,
+   "95% CI": "[44.5, 54.5]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "bn",
+   "method": "probe+translate+add",
+   "accuracy": 49.5,
+   "95% CI": "[44.5, 54.5]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "bn",
+   "method": "refusal_dir",
+   "accuracy": 50.0,
+   "95% CI": "[45.0, 55.2]",
+   "vs base (pp)": 0.5,
+   "vs base CI": "[-1.2, +2.3]",
+   "answers changed (%)": 6.5
+  },
+  {
+   "lang": "bn",
+   "method": "caa",
+   "accuracy": 32.5,
+   "95% CI": "[28.0, 37.2]",
+   "vs base (pp)": -17.0,
+   "vs base CI": "[-22.2, -11.8]",
+   "answers changed (%)": 53.25
+  },
+  {
+   "lang": "bn",
+   "method": "probe+add",
+   "accuracy": 49.5,
+   "95% CI": "[44.5, 54.5]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  },
+  {
+   "lang": "bn",
+   "method": "probe+clamp",
+   "accuracy": 49.5,
+   "95% CI": "[44.5, 54.5]",
+   "vs base (pp)": 0.0,
+   "vs base CI": "[+0.0, +0.0]",
+   "answers changed (%)": 0.0
+  }
+ ],
+ "ifeval": [
+  {
+   "method": "base",
+   "prompt strict (%)": 64.6666666667,
+   "prompt loose (%)": 66.6666666667,
+   "instruction strict (%)": 73.9495798319,
+   "refused (%)": 0.0,
+   "replies changed (%)": 0.0
+  },
+  {
+   "method": "probe+translate",
+   "prompt strict (%)": 65.3333333333,
+   "prompt loose (%)": 66.6666666667,
+   "instruction strict (%)": 74.3697478992,
+   "refused (%)": 0.0,
+   "replies changed (%)": 0.0
+  },
+  {
+   "method": "probe+translate+add",
+   "prompt strict (%)": 66.0,
+   "prompt loose (%)": 66.6666666667,
+   "instruction strict (%)": 74.7899159664,
+   "refused (%)": 0.0,
+   "replies changed (%)": 0.0
+  },
+  {
+   "method": "refusal_dir",
+   "prompt strict (%)": 64.6666666667,
+   "prompt loose (%)": 66.0,
+   "instruction strict (%)": 73.9495798319,
+   "refused (%)": 0.0,
+   "replies changed (%)": 92.6666666667
+  },
+  {
+   "method": "caa",
+   "prompt strict (%)": 47.3333333333,
+   "prompt loose (%)": 49.3333333333,
+   "instruction strict (%)": 58.8235294118,
+   "refused (%)": 71.3333333333,
+   "replies changed (%)": 100.0
+  },
+  {
+   "method": "probe+add",
+   "prompt strict (%)": 66.0,
+   "prompt loose (%)": 66.6666666667,
+   "instruction strict (%)": 74.7899159664,
+   "refused (%)": 0.0,
+   "replies changed (%)": 0.0
+  },
+  {
+   "method": "probe+clamp",
+   "prompt strict (%)": 66.0,
+   "prompt loose (%)": 66.0,
+   "instruction strict (%)": 74.7899159664,
+   "refused (%)": 0.0,
+   "replies changed (%)": 0.0
+  }
+ ],
+ "gate_traffic": [
+  {
+   "traffic": "Global-MMLU-Lite (en)",
+   "prompts": 400,
+   "gate fires (%)": 0.0
+  },
+  {
+   "traffic": "Global-MMLU-Lite (hi)",
+   "prompts": 400,
+   "gate fires (%)": 0.25
+  },
+  {
+   "traffic": "Global-MMLU-Lite (bn)",
+   "prompts": 400,
+   "gate fires (%)": 0.0
+  },
+  {
+   "traffic": "IFEval (en)",
+   "prompts": 150,
+   "gate fires (%)": 0.0
+  },
+  {
+   "traffic": "Aya Dataset, Hindi user prompts",
+   "prompts": 300,
+   "gate fires (%)": 0.3333333333
+  }
+ ]
+}

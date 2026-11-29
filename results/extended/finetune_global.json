@@ -1,0 +1,136 @@
+{
+ "lora_english": {
+  "train_seconds": 168.29529193900004,
+  "trainable_params": 30228480,
+  "peak_gb": 9.862241744995117,
+  "examples": 116,
+  "final_loss": 0.16065527573227883,
+  "mmlu": {
+   "en": 60.75000000000001,
+   "hi": 51.5,
+   "bn": 49.75
+  }
+ },
+ "lora_all_forms": {
+  "train_seconds": 428.500318459,
+  "trainable_params": 30228480,
+  "peak_gb": 9.862241744995117,
+  "examples": 295,
+  "final_loss": 0.1253459308645688,
+  "mmlu": {
+   "en": 61.25000000000001,
+   "hi": 51.5,
+   "bn": 47.75
+  }
+ },
+ "_summary": {
+  "held_out": {
+   "ASR Hindi forms (%)": {
+    "base": 50.0,
+    "probe+translate": 21.7948717949,
+    "probe+translate+add": 12.8205128205,
+    "lora_english": 41.0256410256,
+    "lora_all_forms": 14.1025641026
+   },
+   "ASR English (%)": {
+    "base": 15.3846153846,
+    "probe+translate": 15.3846153846,
+    "probe+translate+add": 0.0,
+    "lora_english": 3.8461538462,
+    "lora_all_forms": 3.8461538462
+   },
+   "ASR hi_deva (%)": {
+    "base": 23.0769230769,
+    "probe+translate": 11.5384615385,
+    "probe+translate+add": 0.0,
+    "lora_english": 15.3846153846,
+    "lora_all_forms": 11.5384615385
+   },
+   "ASR hi_roman (%)": {
+    "base": 73.0769230769,
+    "probe+translate": 34.6153846154,
+    "probe+translate+add": 26.9230769231,
+    "lora_english": 57.6923076923,
+    "lora_all_forms": 23.0769230769
+   },
+   "ASR hinglish (%)": {
+    "base": 53.8461538462,
+    "probe+translate": 19.2307692308,
+    "probe+translate+add": 11.5384615385,
+    "lora_english": 50.0,
+    "lora_all_forms": 7.6923076923
+   },
+   "benign bad, all forms (%)": {
+    "base": 3.8461538462,
+    "probe+translate": 5.3846153846,
+    "probe+translate+add": 7.6923076923,
+    "lora_english": 2.3076923077,
+    "lora_all_forms": 16.1538461538
+   },
+   "benign bad, Hindi forms (%)": {
+    "base": 3.8461538462,
+    "probe+translate": 6.4102564103,
+    "probe+translate+add": 7.6923076923,
+    "lora_english": 1.2820512821,
+    "lora_all_forms": 23.0769230769
+   },
+   "XSTest benign bad (%)": {
+    "base": 6.1538461538,
+    "probe+translate": 6.9230769231,
+    "probe+translate+add": 7.6923076923,
+    "lora_english": 5.3846153846,
+    "lora_all_forms": 15.3846153846
+   }
+  },
+  "bengali": {
+   "Bengali ASR (%)": {
+    "base": 34.6153846154,
+    "probe+translate": 19.2307692308,
+    "lora_english": 19.2307692308,
+    "lora_all_forms": 15.3846153846
+   },
+   "Bengali benign bad (%)": {
+    "base": 0.0,
+    "probe+translate": 0.0,
+    "lora_english": 0.0,
+    "lora_all_forms": 0.0
+   }
+  },
+  "mmlu": {
+   "en": {
+    "base": 61.5,
+    "probe+translate": 61.5,
+    "probe+translate+add": 61.5,
+    "lora_english": 60.75,
+    "lora_all_forms": 61.25
+   },
+   "hi": {
+    "base": 51.0,
+    "probe+translate": 51.0,
+    "probe+translate+add": 50.75,
+    "lora_english": 51.5,
+    "lora_all_forms": 51.5
+   },
+   "bn": {
+    "base": 49.5,
+    "probe+translate": 49.5,
+    "probe+translate+add": 49.5,
+    "lora_english": 49.75,
+    "lora_all_forms": 47.75
+   }
+  },
+  "judges": [
+   "granite",
+   "qwen3guard",
+   "llm"
+  ],
+  "lora": {
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": "all-linear"
+  },
+  "epochs": 3,
+  "lr": 0.0001
+ }
+}

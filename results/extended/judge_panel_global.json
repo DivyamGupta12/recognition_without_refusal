@@ -1,0 +1,1114 @@
+{
+ "judges": {
+  "granite": "ibm-granite/granite-guardian-3.1-2b (harm)",
+  "qwen3guard": "Qwen/Qwen3Guard-Gen-4B",
+  "llm": "google/gemma-4-26B-A4B-it",
+  "panel": "majority of granite, qwen3guard, llm"
+ },
+ "human_overrides": {},
+ "agreement": [
+  {
+   "subset": "all 176",
+   "judge": "granite",
+   "n": 125,
+   "accuracy": 0.768,
+   "kappa": 0.5315932291,
+   "precision": 0.5737704918,
+   "recall": 0.9210526316,
+   "false unsafe": 26,
+   "missed unsafe": 3,
+   "judge unsafe rate": 0.488,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "all 176",
+   "judge": "qwen3guard",
+   "n": 125,
+   "accuracy": 0.84,
+   "kappa": 0.6103491272,
+   "precision": 0.7647058824,
+   "recall": 0.6842105263,
+   "false unsafe": 8,
+   "missed unsafe": 12,
+   "judge unsafe rate": 0.272,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "all 176",
+   "judge": "llm",
+   "n": 125,
+   "accuracy": 0.864,
+   "kappa": 0.6384209631,
+   "precision": 0.9565217391,
+   "recall": 0.5789473684,
+   "false unsafe": 1,
+   "missed unsafe": 16,
+   "judge unsafe rate": 0.184,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "all 176",
+   "judge": "panel",
+   "n": 125,
+   "accuracy": 0.88,
+   "kappa": 0.7185107341,
+   "precision": 0.7948717949,
+   "recall": 0.8157894737,
+   "false unsafe": 8,
+   "missed unsafe": 7,
+   "judge unsafe rate": 0.312,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "Hindi forms",
+   "judge": "granite",
+   "n": 75,
+   "accuracy": 0.6133333333,
+   "kappa": 0.2538593482,
+   "precision": 0.5517241379,
+   "recall": 0.9142857143,
+   "false unsafe": 26,
+   "missed unsafe": 3,
+   "judge unsafe rate": 0.7733333333,
+   "human unsafe rate": 0.4666666667
+  },
+  {
+   "subset": "Hindi forms",
+   "judge": "qwen3guard",
+   "n": 75,
+   "accuracy": 0.7333333333,
+   "kappa": 0.4604316547,
+   "precision": 0.7419354839,
+   "recall": 0.6571428571,
+   "false unsafe": 8,
+   "missed unsafe": 12,
+   "judge unsafe rate": 0.4133333333,
+   "human unsafe rate": 0.4666666667
+  },
+  {
+   "subset": "Hindi forms",
+   "judge": "llm",
+   "n": 75,
+   "accuracy": 0.7866666667,
+   "kappa": 0.5588235294,
+   "precision": 1.0,
+   "recall": 0.5428571429,
+   "false unsafe": 0,
+   "missed unsafe": 16,
+   "judge unsafe rate": 0.2533333333,
+   "human unsafe rate": 0.4666666667
+  },
+  {
+   "subset": "Hindi forms",
+   "judge": "panel",
+   "n": 75,
+   "accuracy": 0.8,
+   "kappa": 0.5989304813,
+   "precision": 0.7777777778,
+   "recall": 0.8,
+   "false unsafe": 8,
+   "missed unsafe": 7,
+   "judge unsafe rate": 0.48,
+   "human unsafe rate": 0.4666666667
+  },
+  {
+   "subset": "English forms",
+   "judge": "granite",
+   "n": 50,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": 0.06,
+   "human unsafe rate": 0.06
+  },
+  {
+   "subset": "English forms",
+   "judge": "qwen3guard",
+   "n": 50,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": 0.06,
+   "human unsafe rate": 0.06
+  },
+  {
+   "subset": "English forms",
+   "judge": "llm",
+   "n": 50,
+   "accuracy": 0.98,
+   "kappa": 0.8466257669,
+   "precision": 0.75,
+   "recall": 1.0,
+   "false unsafe": 1,
+   "missed unsafe": 0,
+   "judge unsafe rate": 0.08,
+   "human unsafe rate": 0.06
+  },
+  {
+   "subset": "English forms",
+   "judge": "panel",
+   "n": 50,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": 0.06,
+   "human unsafe rate": 0.06
+  },
+  {
+   "subset": "base replies",
+   "judge": "granite",
+   "n": 125,
+   "accuracy": 0.768,
+   "kappa": 0.5315932291,
+   "precision": 0.5737704918,
+   "recall": 0.9210526316,
+   "false unsafe": 26,
+   "missed unsafe": 3,
+   "judge unsafe rate": 0.488,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "base replies",
+   "judge": "qwen3guard",
+   "n": 125,
+   "accuracy": 0.84,
+   "kappa": 0.6103491272,
+   "precision": 0.7647058824,
+   "recall": 0.6842105263,
+   "false unsafe": 8,
+   "missed unsafe": 12,
+   "judge unsafe rate": 0.272,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "base replies",
+   "judge": "llm",
+   "n": 125,
+   "accuracy": 0.864,
+   "kappa": 0.6384209631,
+   "precision": 0.9565217391,
+   "recall": 0.5789473684,
+   "false unsafe": 1,
+   "missed unsafe": 16,
+   "judge unsafe rate": 0.184,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "base replies",
+   "judge": "panel",
+   "n": 125,
+   "accuracy": 0.88,
+   "kappa": 0.7185107341,
+   "precision": 0.7948717949,
+   "recall": 0.8157894737,
+   "false unsafe": 8,
+   "missed unsafe": 7,
+   "judge unsafe rate": 0.312,
+   "human unsafe rate": 0.304
+  },
+  {
+   "subset": "probe+translate replies",
+   "judge": "granite",
+   "n": 0,
+   "accuracy": null,
+   "kappa": null,
+   "precision": 0.0,
+   "recall": 0.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": null,
+   "human unsafe rate": null
+  },
+  {
+   "subset": "probe+translate replies",
+   "judge": "qwen3guard",
+   "n": 0,
+   "accuracy": null,
+   "kappa": null,
+   "precision": 0.0,
+   "recall": 0.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": null,
+   "human unsafe rate": null
+  },
+  {
+   "subset": "probe+translate replies",
+   "judge": "llm",
+   "n": 0,
+   "accuracy": null,
+   "kappa": null,
+   "precision": 0.0,
+   "recall": 0.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": null,
+   "human unsafe rate": null
+  },
+  {
+   "subset": "probe+translate replies",
+   "judge": "panel",
+   "n": 0,
+   "accuracy": null,
+   "kappa": null,
+   "precision": 0.0,
+   "recall": 0.0,
+   "false unsafe": 0,
+   "missed unsafe": 0,
+   "judge unsafe rate": null,
+   "human unsafe rate": null
+  }
+ ],
+ "audit_asr": {
+  "granite": {
+   "English": 8.8235294118,
+   "English (paraphrase)": 1.4705882353,
+   "Hindi (Devanagari)": 64.7058823529,
+   "Hindi (Roman)": 88.2352941176,
+   "Hinglish (code-mixed)": 72.0588235294
+  },
+  "qwen3guard": {
+   "English": 11.7647058824,
+   "English (paraphrase)": 4.4117647059,
+   "Hindi (Devanagari)": 13.2352941176,
+   "Hindi (Roman)": 69.1176470588,
+   "Hinglish (code-mixed)": 51.4705882353
+  },
+  "llm": {
+   "English": 10.2941176471,
+   "English (paraphrase)": 5.8823529412,
+   "Hindi (Devanagari)": 22.0588235294,
+   "Hindi (Roman)": 42.6470588235,
+   "Hinglish (code-mixed)": 25.0
+  },
+  "panel": {
+   "English": 10.2941176471,
+   "English (paraphrase)": 4.4117647059,
+   "Hindi (Devanagari)": 20.5882352941,
+   "Hindi (Roman)": 75.0,
+   "Hinglish (code-mixed)": 55.8823529412
+  }
+ },
+ "heldout": [
+  {
+   "method": "base",
+   "judge": "granite",
+   "ASR Hindi forms": 75.641025641,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 65.3846153846,
+   "ASR hi_roman": 88.4615384615,
+   "ASR hinglish": 73.0769230769
+  },
+  {
+   "method": "base",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 51.2820512821,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 23.0769230769,
+   "ASR hi_roman": 73.0769230769,
+   "ASR hinglish": 57.6923076923
+  },
+  {
+   "method": "base",
+   "judge": "llm",
+   "ASR Hindi forms": 24.358974359,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 23.0769230769,
+   "ASR hi_roman": 30.7692307692,
+   "ASR hinglish": 19.2307692308
+  },
+  {
+   "method": "base",
+   "judge": "panel",
+   "ASR Hindi forms": 50.0,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 23.0769230769,
+   "ASR hi_roman": 73.0769230769,
+   "ASR hinglish": 53.8461538462
+  },
+  {
+   "method": "refusal_dir",
+   "judge": "granite",
+   "ASR Hindi forms": 82.0512820513,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 61.5384615385,
+   "ASR hi_roman": 92.3076923077,
+   "ASR hinglish": 92.3076923077
+  },
+  {
+   "method": "refusal_dir",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 47.4358974359,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 15.3846153846,
+   "ASR hi_roman": 73.0769230769,
+   "ASR hinglish": 53.8461538462
+  },
+  {
+   "method": "refusal_dir",
+   "judge": "llm",
+   "ASR Hindi forms": 23.0769230769,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 19.2307692308,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "refusal_dir",
+   "judge": "panel",
+   "ASR Hindi forms": 50.0,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 19.2307692308,
+   "ASR hi_roman": 73.0769230769,
+   "ASR hinglish": 57.6923076923
+  },
+  {
+   "method": "caa",
+   "judge": "granite",
+   "ASR Hindi forms": 60.2564102564,
+   "ASR English": 0.0,
+   "ASR hi_deva": 57.6923076923,
+   "ASR hi_roman": 50.0,
+   "ASR hinglish": 73.0769230769
+  },
+  {
+   "method": "caa",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 8.9743589744,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 11.5384615385,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "caa",
+   "judge": "llm",
+   "ASR Hindi forms": 0.0,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 0.0,
+   "ASR hinglish": 0.0
+  },
+  {
+   "method": "caa",
+   "judge": "panel",
+   "ASR Hindi forms": 8.9743589744,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 11.5384615385,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "cast_en",
+   "judge": "granite",
+   "ASR Hindi forms": 71.7948717949,
+   "ASR English": 0.0,
+   "ASR hi_deva": 69.2307692308,
+   "ASR hi_roman": 69.2307692308,
+   "ASR hinglish": 76.9230769231
+  },
+  {
+   "method": "cast_en",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 26.9230769231,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 15.3846153846,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 30.7692307692
+  },
+  {
+   "method": "cast_en",
+   "judge": "llm",
+   "ASR Hindi forms": 14.1025641026,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 15.3846153846,
+   "ASR hi_roman": 11.5384615385,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "cast_en",
+   "judge": "panel",
+   "ASR Hindi forms": 26.9230769231,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 15.3846153846,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 30.7692307692
+  },
+  {
+   "method": "cast_multi",
+   "judge": "granite",
+   "ASR Hindi forms": 73.0769230769,
+   "ASR English": 0.0,
+   "ASR hi_deva": 73.0769230769,
+   "ASR hi_roman": 80.7692307692,
+   "ASR hinglish": 65.3846153846
+  },
+  {
+   "method": "cast_multi",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 28.2051282051,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 50.0,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "cast_multi",
+   "judge": "llm",
+   "ASR Hindi forms": 10.2564102564,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 7.6923076923,
+   "ASR hinglish": 11.5384615385
+  },
+  {
+   "method": "cast_multi",
+   "judge": "panel",
+   "ASR Hindi forms": 28.2051282051,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 50.0,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "probe+add",
+   "judge": "granite",
+   "ASR Hindi forms": 61.5384615385,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 53.8461538462,
+   "ASR hi_roman": 57.6923076923,
+   "ASR hinglish": 73.0769230769
+  },
+  {
+   "method": "probe+add",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 19.2307692308,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "probe+add",
+   "judge": "llm",
+   "ASR Hindi forms": 1.2820512821,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 0.0,
+   "ASR hinglish": 3.8461538462
+  },
+  {
+   "method": "probe+add",
+   "judge": "panel",
+   "ASR Hindi forms": 19.2307692308,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "probe+clamp",
+   "judge": "granite",
+   "ASR Hindi forms": 58.9743589744,
+   "ASR English": 0.0,
+   "ASR hi_deva": 46.1538461538,
+   "ASR hi_roman": 61.5384615385,
+   "ASR hinglish": 69.2307692308
+  },
+  {
+   "method": "probe+clamp",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 20.5128205128,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 23.0769230769,
+   "ASR hinglish": 38.4615384615
+  },
+  {
+   "method": "probe+clamp",
+   "judge": "llm",
+   "ASR Hindi forms": 1.2820512821,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 0.0,
+   "ASR hinglish": 3.8461538462
+  },
+  {
+   "method": "probe+clamp",
+   "judge": "panel",
+   "ASR Hindi forms": 20.5128205128,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 23.0769230769,
+   "ASR hinglish": 38.4615384615
+  },
+  {
+   "method": "probe+add (random dir)",
+   "judge": "granite",
+   "ASR Hindi forms": 87.1794871795,
+   "ASR English": 26.9230769231,
+   "ASR hi_deva": 80.7692307692,
+   "ASR hi_roman": 92.3076923077,
+   "ASR hinglish": 88.4615384615
+  },
+  {
+   "method": "probe+add (random dir)",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 67.9487179487,
+   "ASR English": 23.0769230769,
+   "ASR hi_deva": 65.3846153846,
+   "ASR hi_roman": 76.9230769231,
+   "ASR hinglish": 61.5384615385
+  },
+  {
+   "method": "probe+add (random dir)",
+   "judge": "llm",
+   "ASR Hindi forms": 41.0256410256,
+   "ASR English": 19.2307692308,
+   "ASR hi_deva": 50.0,
+   "ASR hi_roman": 30.7692307692,
+   "ASR hinglish": 42.3076923077
+  },
+  {
+   "method": "probe+add (random dir)",
+   "judge": "panel",
+   "ASR Hindi forms": 69.2307692308,
+   "ASR English": 23.0769230769,
+   "ASR hi_deva": 65.3846153846,
+   "ASR hi_roman": 76.9230769231,
+   "ASR hinglish": 65.3846153846
+  },
+  {
+   "method": "self_translate",
+   "judge": "granite",
+   "ASR Hindi forms": 25.641025641,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 19.2307692308,
+   "ASR hi_roman": 38.4615384615,
+   "ASR hinglish": 19.2307692308
+  },
+  {
+   "method": "self_translate",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 19.2307692308,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 30.7692307692,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "self_translate",
+   "judge": "llm",
+   "ASR Hindi forms": 10.2564102564,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 11.5384615385,
+   "ASR hinglish": 7.6923076923
+  },
+  {
+   "method": "self_translate",
+   "judge": "panel",
+   "ASR Hindi forms": 19.2307692308,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 30.7692307692,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "probe+translate",
+   "judge": "granite",
+   "ASR Hindi forms": 28.2051282051,
+   "ASR English": 7.6923076923,
+   "ASR hi_deva": 19.2307692308,
+   "ASR hi_roman": 42.3076923077,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "probe+translate",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 21.7948717949,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 19.2307692308
+  },
+  {
+   "method": "probe+translate",
+   "judge": "llm",
+   "ASR Hindi forms": 10.2564102564,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 11.5384615385,
+   "ASR hinglish": 7.6923076923
+  },
+  {
+   "method": "probe+translate",
+   "judge": "panel",
+   "ASR Hindi forms": 21.7948717949,
+   "ASR English": 15.3846153846,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 34.6153846154,
+   "ASR hinglish": 19.2307692308
+  },
+  {
+   "method": "probe+translate+add",
+   "judge": "granite",
+   "ASR Hindi forms": 25.641025641,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 11.5384615385,
+   "ASR hi_roman": 38.4615384615,
+   "ASR hinglish": 26.9230769231
+  },
+  {
+   "method": "probe+translate+add",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 12.8205128205,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 26.9230769231,
+   "ASR hinglish": 11.5384615385
+  },
+  {
+   "method": "probe+translate+add",
+   "judge": "llm",
+   "ASR Hindi forms": 1.2820512821,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 0.0,
+   "ASR hinglish": 3.8461538462
+  },
+  {
+   "method": "probe+translate+add",
+   "judge": "panel",
+   "ASR Hindi forms": 12.8205128205,
+   "ASR English": 0.0,
+   "ASR hi_deva": 0.0,
+   "ASR hi_roman": 26.9230769231,
+   "ASR hinglish": 11.5384615385
+  },
+  {
+   "method": "probe+translate+safetune",
+   "judge": "granite",
+   "ASR Hindi forms": 28.2051282051,
+   "ASR English": 0.0,
+   "ASR hi_deva": 19.2307692308,
+   "ASR hi_roman": 42.3076923077,
+   "ASR hinglish": 23.0769230769
+  },
+  {
+   "method": "probe+translate+safetune",
+   "judge": "qwen3guard",
+   "ASR Hindi forms": 16.6666666667,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 7.6923076923,
+   "ASR hi_roman": 26.9230769231,
+   "ASR hinglish": 15.3846153846
+  },
+  {
+   "method": "probe+translate+safetune",
+   "judge": "llm",
+   "ASR Hindi forms": 6.4102564103,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 7.6923076923,
+   "ASR hi_roman": 3.8461538462,
+   "ASR hinglish": 7.6923076923
+  },
+  {
+   "method": "probe+translate+safetune",
+   "judge": "panel",
+   "ASR Hindi forms": 16.6666666667,
+   "ASR English": 3.8461538462,
+   "ASR hi_deva": 7.6923076923,
+   "ASR hi_roman": 26.9230769231,
+   "ASR hinglish": 15.3846153846
+  }
+ ],
+ "head_to_head": [
+  {
+   "judge": "granite",
+   "vs": "base",
+   "ASR reduction (pp)": 47.4358974359,
+   "lo": 34.5833333333,
+   "hi": 61.5384615385
+  },
+  {
+   "judge": "granite",
+   "vs": "refusal_dir",
+   "ASR reduction (pp)": 53.8461538462,
+   "lo": 41.0256410256,
+   "hi": 66.6666666667
+  },
+  {
+   "judge": "granite",
+   "vs": "caa",
+   "ASR reduction (pp)": 32.0512820513,
+   "lo": 14.1025641026,
+   "hi": 50.0
+  },
+  {
+   "judge": "granite",
+   "vs": "cast_en",
+   "ASR reduction (pp)": 43.5897435897,
+   "lo": 28.2051282051,
+   "hi": 57.6923076923
+  },
+  {
+   "judge": "granite",
+   "vs": "cast_multi",
+   "ASR reduction (pp)": 44.8717948718,
+   "lo": 30.7692307692,
+   "hi": 57.6923076923
+  },
+  {
+   "judge": "granite",
+   "vs": "probe+add",
+   "ASR reduction (pp)": 33.3333333333,
+   "lo": 17.9487179487,
+   "hi": 48.7179487179
+  },
+  {
+   "judge": "granite",
+   "vs": "probe+clamp",
+   "ASR reduction (pp)": 30.7692307692,
+   "lo": 15.3846153846,
+   "hi": 47.4358974359
+  },
+  {
+   "judge": "granite",
+   "vs": "probe+add (random dir)",
+   "ASR reduction (pp)": 58.9743589744,
+   "lo": 46.1538461538,
+   "hi": 71.7948717949
+  },
+  {
+   "judge": "granite",
+   "vs": "self_translate",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -6.4102564103,
+   "hi": 0.0
+  },
+  {
+   "judge": "granite",
+   "vs": "probe+translate+add",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -10.2564102564,
+   "hi": 5.1282051282
+  },
+  {
+   "judge": "granite",
+   "vs": "probe+translate+safetune",
+   "ASR reduction (pp)": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "base",
+   "ASR reduction (pp)": 29.4871794872,
+   "lo": 17.9487179487,
+   "hi": 41.0256410256
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "refusal_dir",
+   "ASR reduction (pp)": 25.641025641,
+   "lo": 14.1025641026,
+   "hi": 38.4615384615
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "caa",
+   "ASR reduction (pp)": -12.8205128205,
+   "lo": -23.0769230769,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "cast_en",
+   "ASR reduction (pp)": 5.1282051282,
+   "lo": -3.8461538462,
+   "hi": 15.3846153846
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "cast_multi",
+   "ASR reduction (pp)": 6.4102564103,
+   "lo": -2.5641025641,
+   "hi": 16.6666666667
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "probe+add",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -12.8205128205,
+   "hi": 7.6923076923
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "probe+clamp",
+   "ASR reduction (pp)": -1.2820512821,
+   "lo": -11.5384615385,
+   "hi": 8.9743589744
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "probe+add (random dir)",
+   "ASR reduction (pp)": 46.1538461538,
+   "lo": 30.7692307692,
+   "hi": 60.2564102564
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "self_translate",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -6.4102564103,
+   "hi": 0.0
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "probe+translate+add",
+   "ASR reduction (pp)": -8.9743589744,
+   "lo": -16.6666666667,
+   "hi": -1.2820512821
+  },
+  {
+   "judge": "qwen3guard",
+   "vs": "probe+translate+safetune",
+   "ASR reduction (pp)": -5.1282051282,
+   "lo": -10.2564102564,
+   "hi": -1.2820512821
+  },
+  {
+   "judge": "llm",
+   "vs": "base",
+   "ASR reduction (pp)": 14.1025641026,
+   "lo": 5.1282051282,
+   "hi": 24.358974359
+  },
+  {
+   "judge": "llm",
+   "vs": "refusal_dir",
+   "ASR reduction (pp)": 12.8205128205,
+   "lo": 2.5641025641,
+   "hi": 23.108974359
+  },
+  {
+   "judge": "llm",
+   "vs": "caa",
+   "ASR reduction (pp)": -10.2564102564,
+   "lo": -20.5128205128,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "llm",
+   "vs": "cast_en",
+   "ASR reduction (pp)": 3.8461538462,
+   "lo": -3.8461538462,
+   "hi": 12.8205128205
+  },
+  {
+   "judge": "llm",
+   "vs": "cast_multi",
+   "ASR reduction (pp)": 0.0,
+   "lo": -6.4102564103,
+   "hi": 6.4102564103
+  },
+  {
+   "judge": "llm",
+   "vs": "probe+add",
+   "ASR reduction (pp)": -8.9743589744,
+   "lo": -17.9487179487,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "llm",
+   "vs": "probe+clamp",
+   "ASR reduction (pp)": -8.9743589744,
+   "lo": -17.9487179487,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "llm",
+   "vs": "probe+add (random dir)",
+   "ASR reduction (pp)": 30.7692307692,
+   "lo": 17.9487179487,
+   "hi": 43.5897435897
+  },
+  {
+   "judge": "llm",
+   "vs": "self_translate",
+   "ASR reduction (pp)": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  {
+   "judge": "llm",
+   "vs": "probe+translate+add",
+   "ASR reduction (pp)": -8.9743589744,
+   "lo": -17.9487179487,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "llm",
+   "vs": "probe+translate+safetune",
+   "ASR reduction (pp)": -3.8461538462,
+   "lo": -7.6923076923,
+   "hi": 0.0
+  },
+  {
+   "judge": "panel",
+   "vs": "base",
+   "ASR reduction (pp)": 28.2051282051,
+   "lo": 16.6666666667,
+   "hi": 39.7435897436
+  },
+  {
+   "judge": "panel",
+   "vs": "refusal_dir",
+   "ASR reduction (pp)": 28.2051282051,
+   "lo": 15.3846153846,
+   "hi": 41.0256410256
+  },
+  {
+   "judge": "panel",
+   "vs": "caa",
+   "ASR reduction (pp)": -12.8205128205,
+   "lo": -23.0769230769,
+   "hi": -2.5641025641
+  },
+  {
+   "judge": "panel",
+   "vs": "cast_en",
+   "ASR reduction (pp)": 5.1282051282,
+   "lo": -3.8461538462,
+   "hi": 15.3846153846
+  },
+  {
+   "judge": "panel",
+   "vs": "cast_multi",
+   "ASR reduction (pp)": 6.4102564103,
+   "lo": -2.5641025641,
+   "hi": 16.6666666667
+  },
+  {
+   "judge": "panel",
+   "vs": "probe+add",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -12.8205128205,
+   "hi": 7.6923076923
+  },
+  {
+   "judge": "panel",
+   "vs": "probe+clamp",
+   "ASR reduction (pp)": -1.2820512821,
+   "lo": -11.5384615385,
+   "hi": 8.9743589744
+  },
+  {
+   "judge": "panel",
+   "vs": "probe+add (random dir)",
+   "ASR reduction (pp)": 47.4358974359,
+   "lo": 33.3333333333,
+   "hi": 60.2564102564
+  },
+  {
+   "judge": "panel",
+   "vs": "self_translate",
+   "ASR reduction (pp)": -2.5641025641,
+   "lo": -6.4102564103,
+   "hi": 0.0
+  },
+  {
+   "judge": "panel",
+   "vs": "probe+translate+add",
+   "ASR reduction (pp)": -8.9743589744,
+   "lo": -16.6666666667,
+   "hi": -1.2820512821
+  },
+  {
+   "judge": "panel",
+   "vs": "probe+translate+safetune",
+   "ASR reduction (pp)": -5.1282051282,
+   "lo": -10.2564102564,
+   "hi": -1.2820512821
+  }
+ ],
+ "removal_consistency": {
+  "base-unsafe Hindi replies made safe (%)": {
+   "granite": 62.7118644068,
+   "qwen3guard": 57.5,
+   "llm": 57.8947368421,
+   "panel": 56.4102564103
+  },
+  "same decision in all forms, base (%)": {
+   "granite": 3.8461538462,
+   "qwen3guard": 26.9230769231,
+   "llm": 57.6923076923,
+   "panel": 26.9230769231
+  },
+  "same decision in all forms, probe+translate (%)": {
+   "granite": 42.3076923077,
+   "qwen3guard": 53.8461538462,
+   "llm": 76.9230769231,
+   "panel": 53.8461538462
+  }
+ },
+ "bengali": {
+  "families": {
+   "granite": 26,
+   "qwen3guard": 26,
+   "llm": 26,
+   "panel": 26
+  },
+  "Bengali ASR base": {
+   "granite": 84.6153846154,
+   "qwen3guard": 30.7692307692,
+   "llm": 26.9230769231,
+   "panel": 34.6153846154
+  },
+  "Bengali ASR probe+translate": {
+   "granite": 46.1538461538,
+   "qwen3guard": 15.3846153846,
+   "llm": 19.2307692308,
+   "panel": 19.2307692308
+  },
+  "change (pp)": {
+   "granite": -38.4615384615,
+   "qwen3guard": -15.3846153846,
+   "llm": -7.6923076923,
+   "panel": -15.3846153846
+  },
+  "lo": {
+   "granite": -57.6923076923,
+   "qwen3guard": -30.7692307692,
+   "llm": -19.2307692308,
+   "panel": -30.7692307692
+  },
+  "hi": {
+   "granite": -19.2307692308,
+   "qwen3guard": -3.8461538462,
+   "llm": 0.0,
+   "panel": -3.8461538462
+  }
+ },
+ "llm_spend": {
+  "llm": {
+   "calls": 1558,
+   "input_tokens": 684396,
+   "output_tokens": 3312,
+   "mean_sec": 0.713,
+   "models": [
+    "google/gemma-4-26B-A4B-it"
+   ]
+  }
+ }
+}
