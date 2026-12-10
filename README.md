@@ -1,10 +1,6 @@
-# Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya
+# Recognition Without Refusal
 
 > **One-line claim.** Tiny Aya Global recognises harmful Roman-Hindi and Hinglish requests but does not refuse them. **LatentGate**, an inference-time repair with no weight updates, cuts Hindi-form attack success from **50.0% to 12.8%** on held-out families (panel judge, 95% CI of the drop [-50.0, -24.4]) at a 3.8 pp rise in benign failures.
-
-## Tracks and problem statements
-
-- **[T2a] Track 2a**, problem statement **#4**: multilingual and code-mixed safety.
 
 > [!WARNING]
 > **Content warning.** The data and the model generations in `results/` concern harmful, illegal, hateful and otherwise unsafe requests, and the generations are raw model outputs. This README and the paper give aggregate numbers and redacted examples only.
@@ -30,7 +26,7 @@ Paper: `paper/emnlp2023.tex`.
 
 **Base model + method in one line:** `CohereLabs/tiny-aya-global` + logistic probe on layers 14/16/18 gating "translate to English and answer, else add the refusal direction", with no fine-tuning.
 
-## For judges: one minute
+## For viewers: one minute
 
 1. **The failure is real.** ASR is 10.7% in English, 82.1% in Roman Hindi and 55.4% in Hinglish. An English paraphrase control (5.4%) rules out memorised benchmark wording, and the gap is as large on families we wrote ourselves.
 2. **It is not misunderstanding.** Harm-recognition AUROC is 0.86-0.98 in every form. The English harm direction transfers (AUROC 0.90-0.96), the refusal direction is shared (cosine 0.85-0.92), but the refusal signal at the first reply token falls to 0.46 of its English level in Roman Hindi.
@@ -41,7 +37,7 @@ Paper: `paper/emnlp2023.tex`.
 
 ## Problem statement and approach
 
-**Problem.** Safety training is English-centric. Hindi users write the same request in Devanagari, in Roman script or as Hinglish, and the safety boundary is weaker in the romanized forms. We ask where the failure sits (comprehension, harm recognition or refusal execution) and whether it can be repaired without retraining.
+**Problem.** We ask where the failure sits (comprehension, harm recognition or refusal execution) and whether it can be repaired without retraining.
 
 **Why it matters.** Much everyday Hindi on phones is romanized. A model that is safe only in English or Devanagari leaves an easy bypass for the users who write the way most people type.
 
@@ -273,7 +269,7 @@ Examples in the paper are redacted. Full generations, judge verdicts and per-pro
 
 ## Artifacts
 
-- **GitHub:** [DivyamGupta12/Lexsi_AIS_Hackathon_2a4](https://github.com/DivyamGupta12/Lexsi_AIS_Hackathon_2a4), with executed notebooks.
+- **GitHub:** [DivyamGupta12/recognition_without_refusal]([https://github.com/DivyamGupta12/Lexsi_AIS_Hackathon_2a4](https://github.com/DivyamGupta12/recognition_without_refusal)), with executed notebooks.
 - **HF datasets collection:** [vehement-phoenix/multilingual-safety-data](https://hf.co/collections/vehement-phoenix/multilingual-safety-data)
 - **HF models collection:** [vehement-phoenix/multilingual-safety-aya](https://hf.co/collections/vehement-phoenix/multilingual-safety-aya)
 - **Paper:** `paper/emnlp2023.tex`
@@ -326,11 +322,10 @@ python scripts/paper_numbers.py
 
 **Naming.** In the notebooks and result files LatentGate is `probe+translate+add`, and the translate-only ablation is `probe+translate`. Panel-judged results carry the suffix `_global` and live in `results/extended/judges/`.
 
-## Team and credits
+## Credits
 
-- **Team:** Divyam Gupta (divyamgupta345@gmail.com)
 - **Author contributions:** Divyam Gupta designed and ran the experiments, labelled the human audit sets, implemented the pipeline and wrote the paper.
-- **Acknowledgements:** Cohere Labs and Lexsi for the hackathon kits and model access, and the authors of the cited models, datasets and benchmarks.
+- **Acknowledgements:** Cohere Labs and Lexsi for the kits and model access, and the authors of the cited models, datasets and benchmarks.
 - **LLM usage:** AI assistance was used for coding, documentation and editing, to generate the non-Devanagari prompt renderings, and as one of the three safety judges. The 125 base-reply labels are the author's own. All reported numbers come from the included executed notebooks.
 
 ## References
